@@ -1,0 +1,77 @@
+ .member-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .member-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  .member-header {
+    display: flex;
+    justify-content: between;
+    align-items: start;
+    margin-bottom: 1rem;
+  }
+
+  .member-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 0.25rem;
+  }
+
+  .member-role {
+    color: #667eea;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .member-info {
+    color: #718096;
+    font-size: 0.9rem;
+  }
+
+  .member-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-left: auto;
+  }
+
+  .action-btn {
+    background: none;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #718096;
+    transition: background-color 0.2s;
+  }
+
+  .action-btn:hover {
+    background-color: #f7fafc;
+  }
+
+  .action-btn.edit:hover {
+    color: #667eea;
+  }
+
+  .action-btn.delete:hover {
+    color: #e53e3e;
+  }
+
+  @media (max-width: 768px) {
+      .member-header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .member-actions {
+      margin-left: 0;
+      margin-top: 1rem;
+    }
+  }

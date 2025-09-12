@@ -1,4 +1,4 @@
-import { Users, UserPlus, Calendar, Menu, X, Search, Plus, Edit, Trash2 } from 'lucide-react';
+import { Users, UserPlus, Calendar, Menu, X } from 'lucide-react';
 import './Header.css';
 
 export default function Header({ activeTab, setActiveTab, isNavOpen, setIsNavOpen }) {
