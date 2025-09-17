@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Header from './components/Header/Header';
 import MembersPage from './components/MembersPage/MembersPage';
+import FirstTimersPage from './components/FirstTimersPage/FirstTimersPage';
 import './App.css'
 
 function App() {
@@ -55,6 +56,14 @@ function App() {
               onDeleteMember={handleDeleteMember}
             />
         )}
+          {activeTab === 'first-timers' && (
+            <FirstTimersPage 
+              members={members.filter(m => m.isFirstTimer)} 
+              onEditMember={(member) => openModal('member', member)}
+              onDeleteMember={handleDeleteMember}
+            />
+        )}
+
         </main>
       </div>
     </>

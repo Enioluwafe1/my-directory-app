@@ -64,6 +64,25 @@
     color: #e53e3e;
   }
 
+    .badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+
+  .badge.first-timer {
+    background-color: #fed7d7;
+    color: #c53030;
+  }
+
+  .badge.member {
+    background-color: #c6f6d5;
+    color: #2f855a;
+  }
+
   @media (max-width: 768px) {
       .member-header {
       flex-direction: column;
