@@ -1,0 +1,47 @@
+  .activity-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .activity-header {
+    display: flex;
+    justify-content: between;
+    align-items: start;
+    margin-bottom: 1rem;
+  }
+
+  .activity-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+  }
+
+  .activity-date {
+    color: #667eea;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem; 
+  }
+
+  .activity-description {
+    color: #718096;
+    line-height: 1.6;
+  }
+
+  .activity-actions {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  @media (max-width: 768px) {
+     .activity-header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .activity-actions {
+      margin-top: 1rem;
+    }
+  }
