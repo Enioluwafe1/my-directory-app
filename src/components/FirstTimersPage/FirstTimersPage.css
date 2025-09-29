@@ -1,0 +1,28 @@
+  .welcome-banner {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .welcome-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .welcome-text {
+    opacity: 0.9;
+  }
+
+  @media (max-width: 768px) {
+    .welcome-banner {
+      padding: 1.5rem;
+    }
+    
+    .welcome-title {
+      font-size: 1.2rem;
+    }
+  }

@@ -19,6 +19,11 @@ export default function FirstTimersPage ({ members, onEditMember, onDeleteMember
         <p className="page-subtitle">New members who joined recently</p>
       </div>
 
+      <div className="welcome-banner">
+        <div className="welcome-title">Welcome to our organization! 🎉</div>
+        <div className="welcome-text">We're excited to have you join our community</div>
+      </div>
+
       <div className="stats-grid">
         <div className="stat-card">
           <div className="stat-number">{members.length}</div>

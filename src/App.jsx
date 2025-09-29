@@ -12,9 +12,9 @@ function App() {
   const [activeTab, setActiveTab] = useState('members');
   const [isNavOpen, setIsNavOpen] = useState(false);
   const [members, setMembers] = useState([
-    { id: 1, name: 'John Doe', role: 'Team Lead', email: 'john@example.com', phone: '+1234567890', isFirstTimer: false, joinDate: '2024-01-15' },
-    { id: 2, name: 'Jane Smith', role: 'Developer', email: 'jane@example.com', phone: '+1234567891', isFirstTimer: true, joinDate: '2024-08-20' },
-    { id: 3, name: 'Bob Johnson', role: 'Designer', email: 'bob@example.com', phone: '+1234567892', isFirstTimer: false, joinDate: '2024-06-10' }
+    { id: 1, name: 'John Doe', role: 'Team Lead', email: 'john@example.com', phone: '+1234567890', isFirstTimer: false, joinDate: '2025-01-15' },
+    { id: 2, name: 'Jane Smith', role: 'Developer', email: 'jane@example.com', phone: '+1234567891', isFirstTimer: true, joinDate: '2025-08-20' },
+    { id: 3, name: 'Bob Johnson', role: 'Designer', email: 'bob@example.com', phone: '+1234567892', isFirstTimer: false, joinDate: '2025-06-10' }
   ]);
   const [activities, setActivities] = useState([
     { id: 1, title: 'Weekly Team Meeting', date: '2025-09-10', time: '10:00 AM', description: 'Regular weekly standup meeting to discuss progress and blockers.', type: 'weekly' },
