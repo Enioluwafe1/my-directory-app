@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './FirstTimersPage.css';
-import MemberCard from '../MembersPage/MemberCard';
+import MemberCard from '../MemberCard/MemberCard';
 import { Search } from 'lucide-react';
 
 export default function FirstTimersPage ({ members, onEditMember, onDeleteMember }) {

@@ -1,7 +1,7 @@
 import { Search, Plus, } from 'lucide-react';
 import { useState } from 'react';
 import './MembersPage.css';
-import MemberCard from './MemberCard';
+import MemberCard from '../MemberCard/MemberCard';
 
 export default function MembersPage ({ members, onAddMember, onEditMember, onDeleteMember }) {
   const [searchTerm, setSearchTerm] = useState('');

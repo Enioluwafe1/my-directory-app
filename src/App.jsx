@@ -4,8 +4,8 @@ import MembersPage from './components/MembersPage/MembersPage';
 import FirstTimersPage from './components/FirstTimersPage/FirstTimersPage';
 import ActivitiesPage from './components/ActivitiesPage/ActivitiesPage';
 import Modal from './components/Modal/Modal';
-import MemberForm from './components/Modal/MemberForm';
-import ActivityForm from './components/Modal/ActivityForm';
+import MemberForm from './components/MemberForm/MemberForm';
+import ActivityForm from './components/ActivityForm/ActivityForm';
 import './App.css'
 
 function App() {

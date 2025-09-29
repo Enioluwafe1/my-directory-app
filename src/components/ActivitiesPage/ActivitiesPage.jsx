@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './ActivitiesPage.css';
-import ActivityCard from './ActivityCard';
+import ActivityCard from '../ActivityCard/ActivityCard';
 import { Search, Plus } from 'lucide-react';
 
 export default function ActivitiesPage ({ activities, onAddActivity, onEditActivity, onDeleteActivity })  {

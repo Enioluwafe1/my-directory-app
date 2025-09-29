@@ -59,8 +59,8 @@
     .nav {
       display: none;
       position: absolute;
-      width: 50%;
-      top: 53px;
+      width: 100%;
+      top: 52px;
       right: 0;
       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
       flex-direction: column;
@@ -68,7 +68,6 @@
       backdrop-filter: blur(10px);
       gap: 12px; 
       box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
-      border-radius: 12px;
       z-index: 1000;
       transition: opacity 0.3s ease, transform 0.3s ease;
       opacity: 0;
